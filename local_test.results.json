@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "run_started": "2025-12-15T00:22:09.679986Z",
+    "args": {
+      "targets": "localtarget.txt",
+      "ports": "8000",
+      "workers": 20,
+      "http": true,
+      "tls": false,
+      "timeout": 5.0,
+      "output": "local_test",
+      "retry": 1,
+      "resume": false,
+      "verbose": false
+    },
+    "resumed": false
+  },
+  "targets": {
+    "localhost": {
+      "ports": {
+        "8000": {
+          "status": "open",
+          "banner": "No banner",
+          "service_hint": "http",
+          "scanned_at": "2025-12-15T00:22:09.625036Z",
+          "http": {
+            "url": "http://localhost:8000",
+            "status_code": 200,
+            "final_url": "http://localhost:8000/",
+            "server_header": "SimpleHTTP/0.6 Python/3.13.9",
+            "title": "Directory listing for /",
+            "meta_description": "N/A",
+            "cookies": [],
+            "response_sample": "<!DOCTYPE HTML>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Directory listing for /</title>\n</head>\n<body>\n<h1>Directory listing for /</h1>\n<hr>\n<ul>\n<li><a href=\".vs/\">.vs/</a></li>\n<li><a href=\"final_test.results.csv\">final_test.results.csv</a></li>\n<li><a href=\"final_test_results.json\">final_test_results.json</a></li>\n<li><a href=\"lab1.results.csv\">lab1.results.csv</a></li>\n<li><a href=\"lab1.results.json\">lab1.results.json</a></li>\n<li><a href=\"local_test.results.csv\">local_test.results.csv</a></li>\n<li><a href=\"local_test.results.json\">local_test.results.json</a></li>\n<li><a href=\"localtarget.txt\">localtarget.txt</a></li>\n<li><a href=\"my_scan.results.csv\">my_scan.results.csv</a></li>\n<li><a href=\"my_scan_results.json\">my_scan_results.json</a></li>\n<li><a href=\"recon.py\">recon.py</a></li>\n<li><a href=\"targets.txt\">targets.txt</a></li>\n</ul>\n<hr>\n</body>\n</html>\n",
+            "fingerprint": []
+          }
+        }
+      }
+    }
+  }
+}

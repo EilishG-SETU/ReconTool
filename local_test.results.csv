@@ -1,0 +1,2 @@
+host,port,status,service_hint,http_status,http_title,server_header,fingerprint_tags,cert_subject_cn,cert_notAfter,banner_snippet
+localhost,8000,open,http,200,Directory listing for /,SimpleHTTP/0.6 Python/3.13.9,,,,No banner

@@ -1,0 +1,5 @@
+host,port,status,service_hint,http_status,http_title,server_header,fingerprint_tags,cert_subject_cn,cert_notAfter,banner_snippet
+nmap.scanme.org,443,open,tcp,,,,,,,N/A
+nmap.scanme.org,80,open,http,200,Go ahead and ScanMe!,Apache/2.4.7 (Ubuntu),Apache,,,No banner
+example.com,80,open,http,200,Example Domain,N/A,,,,No banner
+example.com,443,open,https,200,Example Domain,N/A,,*.example.com,Jan 15 23:59:59 2026 GMT,No banner
